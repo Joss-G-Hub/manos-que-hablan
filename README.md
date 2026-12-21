@@ -74,7 +74,7 @@ El APK queda en `build/app/outputs/flutter-apk/app-release.apk`.
 
 ## Descargar la app
 
-El APK listo para instalar está en la sección **Releases** de este repositorio (si está publicado).
+El APK listo para instalar está en [Releases](https://github.com/Joss-G-Hub/manos-que-hablan/releases/latest): descarga `manos-que-hablan.apk` y ábrelo en un teléfono Android.
 
 ## Consejos de uso
 
